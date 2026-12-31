@@ -1,0 +1,175 @@
+[
+  {
+    "id": "strike",
+    "name": "Strike",
+    "type": "Melee",
+    "attack": 3,
+    "defense": 1,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Common",
+    "element": "Physical",
+    "effects": [],
+    "description": "A dependable sword strike."
+  },
+  {
+    "id": "bronze-guard",
+    "name": "Bronze Guard",
+    "type": "Melee",
+    "attack": 1,
+    "defense": 3,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Common",
+    "element": "Physical",
+    "effects": [],
+    "description": "A sturdy defensive stance."
+  },
+  {
+    "id": "fireball",
+    "name": "Fireball",
+    "type": "Magic",
+    "attack": 5,
+    "defense": 0,
+    "cost": 3,
+    "delay": 1,
+    "rarity": "Uncommon",
+    "element": "Fire",
+    "effects": [],
+    "description": "A slow but powerful spell."
+  },
+  {
+    "id": "piercing-shot",
+    "name": "Piercing Shot",
+    "type": "Ranged",
+    "attack": "4",
+    "defense": 0,
+    "cost": 2,
+    "delay": 0,
+    "rarity": "Uncommon",
+    "element": "Physical",
+    "effects": [
+      { "kind": "bonusDamage", "amount": 1, "trigger": "onAttack" }
+    ],
+    "description": "An arrow that slips past even a prepared guard."
+  },
+  {
+    "id": "dragon-talisman",
+    "name": "Dragon Talisman",
+    "type": "Talisman",
+    "attack": 0,
+    "defense": 0,
+    "cost": 4,
+    "delay": 0,
+    "rarity": "Rare",
+    "element": "Fire",
+    "effects": [
+      { "kind": "attackBonus", "amount": 2, "trigger": "passive" }
+    ],
+    "description": "Passive: your attacks gain +2 attack while this talisman is equipped."
+  },
+  {
+    "id": "aegis-talisman",
+    "name": "Aegis Talisman",
+    "type": "Talisman",
+    "attack": 0,
+    "defense": 0,
+    "cost": 4,
+    "delay": 0,
+    "rarity": "Rare",
+    "element": "Light",
+    "effects": [
+      { "kind": "defenseBonus", "amount": 2, "trigger": "passive" }
+    ],
+    "description": "Passive: your defense gains +2 while this talisman is equipped."
+  },
+  {
+    "id": "emberward-talisman",
+    "name": "Emberward Talisman",
+    "type": "Talisman",
+    "attack": 0,
+    "defense": 0,
+    "cost": 3,
+    "delay": 0,
+    "rarity": "Epic",
+    "element": "Fire",
+    "effects": [
+      { "kind": "preventDepletion", "amount": 1, "trigger": "passive" }
+    ],
+    "description": "Passive: prevent 1 card from being depleted by each attack."
+  },
+  {
+    "id": "field-ration",
+    "name": "Field Ration",
+    "type": "Item",
+    "attack": 0,
+    "defense": 0,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Common",
+    "element": "Neutral",
+    "effects": [
+      { "kind": "drawCards", "amount": 1, "trigger": "onPlay" }
+    ],
+    "description": "Draw a card."
+  },
+  {
+    "id": "ward-reaction",
+    "name": "Ward Reaction",
+    "type": "Reaction",
+    "attack": 0,
+    "defense": 2,
+    "cost": 2,
+    "delay": 0,
+    "rarity": "Uncommon",
+    "element": "Light",
+    "effects": [
+      { "kind": "preventDepletion", "amount": 2, "trigger": "onDefense" }
+    ],
+    "description": "Prevent 2 cards from being depleted by the next attack."
+  },
+  {
+    "id": "heavy-blow",
+    "name": "Heavy Blow",
+    "type": "Melee",
+    "attack": 8,
+    "defense": 0,
+    "cost": 5,
+    "delay": 1,
+    "rarity": "Epic",
+    "element": "Physical",
+    "effects": [],
+    "description": "A ponderous blow that takes a turn to prepare."
+  },
+  {
+    "id": "counterweight-charm",
+    "name": "Counterweight Charm",
+    "type": "Talisman",
+    "attack": 0,
+    "defense": 0,
+    "cost": 3,
+    "delay": 0,
+    "rarity": "Epic",
+    "element": "Dark",
+    "effects": [
+      { "kind": "addDamageCounters", "amount": 2, "trigger": "onPlay" },
+      { "kind": "damagePerCounter", "amount": 1, "trigger": "onAttack" }
+    ],
+    "description": "On play, gain 2 damage counters. Your attacks expend damage counters for +1 damage each."
+  },
+  {
+    "id": "reserve-orders",
+    "name": "Reserve Orders",
+    "type": "Item",
+    "attack": 0,
+    "defense": 0,
+    "cost": 2,
+    "delay": 0,
+    "rarity": "Uncommon",
+    "element": "Neutral",
+    "effects": [
+      { "kind": "drawCards", "amount": 2, "trigger": "onPlay" }
+    ],
+    "description": "Draw 2 cards."
+  }
+]

@@ -1,0 +1,406 @@
+[
+  {
+    "id": "sovereign-wrath",
+    "name": "Sovereign's Wrath",
+    "type": "Melee",
+    "attack": 8,
+    "defense": 2,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Epic",
+    "element": "Physical",
+    "effects": [],
+    "description": "A blow from the throne itself.",
+    "bossOnly": true
+  },
+  {
+    "id": "cataclysm",
+    "name": "Cataclysm",
+    "type": "Magic",
+    "attack": 7,
+    "defense": 3,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Epic",
+    "element": "Fire",
+    "effects": [],
+    "description": "The sky itself answers the boss's call.",
+    "bossOnly": true
+  },
+  {
+    "id": "worldbreaker",
+    "name": "Worldbreaker",
+    "type": "Melee",
+    "attack": 9,
+    "defense": 0,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Legendary",
+    "element": "Physical",
+    "effects": [],
+    "description": "Nothing made by hands can stand before it.",
+    "bossOnly": true
+  },
+  {
+    "id": "abyssal-grasp",
+    "name": "Abyssal Grasp",
+    "type": "Magic",
+    "attack": 6,
+    "defense": 4,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Epic",
+    "element": "Dark",
+    "effects": [],
+    "description": "Cold hands pull the living down.",
+    "bossOnly": true
+  },
+  {
+    "id": "doom-herald",
+    "name": "Doom Herald",
+    "type": "Ranged",
+    "attack": 7,
+    "defense": 2,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Rare",
+    "element": "Dark",
+    "effects": [],
+    "description": "It announces what comes next.",
+    "bossOnly": true
+  },
+  {
+    "id": "soul-harvest",
+    "name": "Soul Harvest",
+    "type": "Magic",
+    "attack": 4,
+    "defense": 2,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Epic",
+    "element": "Dark",
+    "effects": [
+      { "kind": "depleteOpponent", "amount": 3, "trigger": "onAttack" }
+    ],
+    "description": "On attack: a random hero depletes 3 cards.",
+    "bossOnly": true
+  },
+  {
+    "id": "dark-mending",
+    "name": "Dark Mending",
+    "type": "Magic",
+    "attack": 1,
+    "defense": 4,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Rare",
+    "element": "Dark",
+    "effects": [
+      { "kind": "heal", "amount": 4, "trigger": "onPlay" }
+    ],
+    "description": "On clash: shuffle 4 random cards from the boss's discard into its deck.",
+    "bossOnly": true
+  },
+  {
+    "id": "titans-blood",
+    "name": "Titan's Blood",
+    "type": "Melee",
+    "attack": 3,
+    "defense": 3,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Epic",
+    "element": "Physical",
+    "effects": [
+      { "kind": "statBuff", "stat": "strength", "amount": 2, "duration": 3, "trigger": "onPlay" }
+    ],
+    "description": "On clash: the boss gains +2 Strength for 3 turns.",
+    "bossOnly": true
+  },
+  {
+    "id": "elders-aegis",
+    "name": "Elder's Aegis",
+    "type": "Melee",
+    "attack": 0,
+    "defense": 9,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Epic",
+    "element": "Physical",
+    "effects": [],
+    "description": "A wall of ancient, patient stone.",
+    "bossOnly": true
+  },
+  {
+    "id": "mountain-of-bone",
+    "name": "Mountain of Bone",
+    "type": "Melee",
+    "attack": 1,
+    "defense": 8,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Rare",
+    "element": "Physical",
+    "effects": [],
+    "description": "The fallen became the fortress.",
+    "bossOnly": true
+  },
+  {
+    "id": "obsidian-bulwark",
+    "name": "Obsidian Bulwark",
+    "type": "Melee",
+    "attack": 0,
+    "defense": 7,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Rare",
+    "element": "Earth",
+    "effects": [
+      { "kind": "preventDepletion", "amount": 2, "trigger": "onDefense" }
+    ],
+    "description": "On defense: prevents 2 depletion.",
+    "bossOnly": true
+  },
+  {
+    "id": "bone-palisade",
+    "name": "Bone Palisade",
+    "type": "Melee",
+    "attack": 0,
+    "defense": 6,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Common",
+    "element": "Physical",
+    "effects": [],
+    "description": "Sharpened remains, woven tight.",
+    "bossOnly": true
+  },
+  {
+    "id": "grave-shroud",
+    "name": "Grave Shroud",
+    "type": "Magic",
+    "attack": 2,
+    "defense": 5,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Rare",
+    "element": "Dark",
+    "effects": [],
+    "description": "The dead do not rest easy near it.",
+    "bossOnly": true
+  },
+  {
+    "id": "wyrm-fire",
+    "name": "Wyrm Fire",
+    "type": "Magic",
+    "attack": 6,
+    "defense": 1,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Rare",
+    "element": "Fire",
+    "effects": [],
+    "description": "Ancient flame that remembers being a dragon.",
+    "bossOnly": true
+  },
+  {
+    "id": "rime-lance",
+    "name": "Rime Lance",
+    "type": "Ranged",
+    "attack": 6,
+    "defense": 1,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Rare",
+    "element": "Ice",
+    "effects": [],
+    "description": "Cold enough to stop a war.",
+    "bossOnly": true
+  },
+  {
+    "id": "siege-hammer",
+    "name": "Siege Hammer",
+    "type": "Melee",
+    "attack": 7,
+    "defense": 1,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Common",
+    "element": "Physical",
+    "effects": [],
+    "description": "Brought down walls before walls were fashionable.",
+    "bossOnly": true
+  },
+  {
+    "id": "plague-banner",
+    "name": "Plague Banner",
+    "type": "Magic",
+    "attack": 5,
+    "defense": 2,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Rare",
+    "element": "Dark",
+    "effects": [
+      { "kind": "depleteOpponent", "amount": 1, "trigger": "onAttack" }
+    ],
+    "description": "On attack: a random hero depletes 1 card.",
+    "bossOnly": true
+  },
+  {
+    "id": "thorned-crown",
+    "name": "Thorned Crown",
+    "type": "Melee",
+    "attack": 2,
+    "defense": 6,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Epic",
+    "element": "Earth",
+    "effects": [
+      { "kind": "depleteOpponent", "amount": 1, "trigger": "onDefense" }
+    ],
+    "description": "On defense: a random hero depletes 1 card.",
+    "bossOnly": true
+  },
+  {
+    "id": "awaken-ragnarok",
+    "name": "Ragnarok",
+    "type": "Magic",
+    "attack": 12,
+    "defense": 4,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Mythic",
+    "element": "Fire",
+    "effects": [
+      { "kind": "statBuff", "stat": "strength", "amount": 3, "duration": 99, "trigger": "onPlay" }
+    ],
+    "description": "AWAKENING — The world ends politely, then all at once.",
+    "bossOnly": true,
+    "awakening": true
+  },
+  {
+    "id": "awaken-bastion",
+    "name": "The Unbroken",
+    "type": "Melee",
+    "attack": 2,
+    "defense": 14,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Mythic",
+    "element": "Physical",
+    "effects": [
+      { "kind": "heal", "amount": 6, "trigger": "onPlay" },
+      { "kind": "statBuff", "stat": "resistance", "amount": 4, "duration": 99, "trigger": "onPlay" }
+    ],
+    "description": "AWAKENING — What cannot be broken only grows stronger.",
+    "bossOnly": true,
+    "awakening": true
+  },
+  {
+    "id": "awaken-annihilation",
+    "name": "Annihilation",
+    "type": "Magic",
+    "attack": 10,
+    "defense": 6,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Mythic",
+    "element": "Dark",
+    "effects": [
+      { "kind": "depleteOpponent", "amount": 4, "trigger": "onAttack" }
+    ],
+    "description": "AWAKENING — It does not hate you. It simply ends you.",
+    "bossOnly": true,
+    "awakening": true
+  },
+  {
+    "id": "awaken-last-stand",
+    "name": "Last Stand",
+    "type": "Melee",
+    "attack": 6,
+    "defense": 10,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Mythic",
+    "element": "Physical",
+    "effects": [
+      { "kind": "heal", "amount": 4, "trigger": "onPlay" }
+    ],
+    "description": "AWAKENING — Cornered, it becomes something else entirely.",
+    "bossOnly": true,
+    "awakening": true
+  },
+  {
+    "id": "awaken-goreplate",
+    "name": "Goreplate",
+    "type": "Melee",
+    "attack": 3,
+    "defense": 13,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Mythic",
+    "element": "Physical",
+    "effects": [
+      { "kind": "heal", "amount": 4, "trigger": "onPlay" },
+      { "kind": "statBuff", "stat": "resistance", "amount": 3, "duration": 99, "trigger": "onPlay" }
+    ],
+    "description": "AWAKENING — The warlord's scars fuse into living armor.",
+    "bossOnly": true,
+    "awakening": true
+  },
+  {
+    "id": "awaken-wyrm-dive",
+    "name": "Wyrm Dive",
+    "type": "Magic",
+    "attack": 13,
+    "defense": 4,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Mythic",
+    "element": "Fire",
+    "effects": [
+      { "kind": "depleteOpponent", "amount": 3, "trigger": "onAttack" }
+    ],
+    "description": "AWAKENING — The sky itself folds into teeth.",
+    "bossOnly": true,
+    "awakening": true
+  },
+  {
+    "id": "awaken-necrotic-veil",
+    "name": "Necrotic Veil",
+    "type": "Magic",
+    "attack": 3,
+    "defense": 13,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Mythic",
+    "element": "Dark",
+    "effects": [
+      { "kind": "preventDepletion", "amount": 3, "trigger": "onPlay" },
+      { "kind": "heal", "amount": 3, "trigger": "onPlay" }
+    ],
+    "description": "AWAKENING — Death itself stands between the Lich and harm.",
+    "bossOnly": true,
+    "awakening": true
+  },
+  {
+    "id": "awaken-final-rush",
+    "name": "Final Rush",
+    "type": "Melee",
+    "attack": 11,
+    "defense": 5,
+    "cost": 1,
+    "delay": 0,
+    "rarity": "Mythic",
+    "element": "Physical",
+    "effects": [
+      { "kind": "attackBonus", "amount": 3, "trigger": "onAttack" },
+      { "kind": "statBuff", "stat": "strength", "amount": 2, "duration": 99, "trigger": "onPlay" }
+    ],
+    "description": "AWAKENING — The champion does not retreat. Ever.",
+    "bossOnly": true,
+    "awakening": true
+  }
+]

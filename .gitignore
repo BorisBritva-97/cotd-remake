@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Temp art-fetch working files (Met CSV cache, dumps)
+scripts/tmp/

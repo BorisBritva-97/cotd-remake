@@ -1,0 +1,117 @@
+[
+  {
+    "id": "gnoll-warlord",
+    "name": "Gnoll Warlord",
+    "title": "Boss of the Ashen Pass",
+    "description": "A sneering brute who rules the pass by tooth and terror. Every fifth turn it stops playing fair.",
+    "awakeningEvery": 5,
+    "awakeningAttackCardId": "awaken-ragnarok",
+    "awakeningDefenseCardId": "awaken-goreplate",
+    "deck": {
+      "size": 25,
+      "fixed": {
+        "sovereign-wrath": 4,
+        "doom-herald": 4,
+        "siege-hammer": 4,
+        "bone-palisade": 4,
+        "soul-harvest": 2,
+        "dark-mending": 2,
+        "titans-blood": 2,
+        "thorned-crown": 2,
+        "grave-shroud": 1
+      },
+      "randomFromPool": {
+        "pool": "boss",
+        "count": 0
+      },
+      "playerCards": 0
+    },
+    "color": "amber"
+  },
+  {
+    "id": "elder-dragon",
+    "name": "Elder Dragon",
+    "title": "The Hoarfrost Wyrm",
+    "description": "Ancient, patient, and impossible to kill outright. Its awakening is a wall that fights back.",
+    "awakeningEvery": 5,
+    "awakeningAttackCardId": "awaken-wyrm-dive",
+    "awakeningDefenseCardId": "awaken-bastion",
+    "deck": {
+      "size": 25,
+      "fixed": {
+        "wyrm-fire": 3,
+        "rime-lance": 3,
+        "cataclysm": 2,
+        "elders-aegis": 4,
+        "obsidian-bulwark": 3,
+        "mountain-of-bone": 3,
+        "dark-mending": 2,
+        "titans-blood": 2,
+        "grave-shroud": 1,
+        "soul-harvest": 2
+      },
+      "randomFromPool": {
+        "pool": "boss",
+        "count": 0
+      },
+      "playerCards": 0
+    },
+    "color": "sky"
+  },
+  {
+    "id": "lich-king",
+    "name": "The Lich King",
+    "title": "Crown of the Dead Court",
+    "description": "A ruler of graves who spends its power slowly and spends it all at once.",
+    "awakeningEvery": 4,
+    "awakeningAttackCardId": "awaken-annihilation",
+    "awakeningDefenseCardId": "awaken-necrotic-veil",
+    "deck": {
+      "size": 25,
+      "fixed": {
+        "abyssal-grasp": 4,
+        "doom-herald": 3,
+        "worldbreaker": 2,
+        "soul-harvest": 4,
+        "plague-banner": 4,
+        "dark-mending": 3,
+        "titans-blood": 2,
+        "bone-palisade": 3
+      },
+      "randomFromPool": {
+        "pool": "boss",
+        "count": 0
+      },
+      "playerCards": 0
+    },
+    "color": "purple"
+  },
+  {
+    "id": "arena-champion",
+    "name": "Arena Champion",
+    "title": "The Defending Titleholder",
+    "description": "A mixed deck of arena monsters and champion's gear \u0432\u0402\u201d the tutorial boss.",
+    "awakeningEvery": 6,
+    "awakeningAttackCardId": "awaken-final-rush",
+    "awakeningDefenseCardId": "awaken-last-stand",
+    "deck": {
+      "size": 20,
+      "fixed": {
+        "siege-hammer": 2,
+        "bone-palisade": 2,
+        "grave-shroud": 1,
+        "titans-blood": 1,
+        "dark-mending": 1,
+        "thorned-crown": 1,
+        "soul-harvest": 2,
+        "mountain-of-bone": 2
+      },
+      "randomFromPool": {
+        "pool": "boss",
+        "count": 4
+      },
+      "playerCards": 4
+    },
+    "color": "emerald"
+  }
+]
